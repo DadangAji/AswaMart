@@ -1,0 +1,498 @@
+/* CSS Variables */
+:root {
+  --primary: rgb(178, 100, 10);
+  --bg: rgba(41, 7, 2, 0.8);
+}
+
+/* Reset Styles */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  outline: none;
+  border: none;
+  text-decoration: none;
+  /* Smooth Font Rendering */
+}
+
+/*Menjadikan hover smooth*/
+html {
+  scroll-behavior: smooth;
+}
+
+/* Global Styles */
+body {
+  font-family: "Poppins", sans-serif;
+  background-color: var(--bg);
+  color: #fff;
+}
+
+/* Navbar Styles */
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1.4rem 7%;
+  background-color: rgba(33, 9, 1, 0.8);
+  border-bottom: 1px solid #b6895b;
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  z-index: 1000;
+}
+
+.navbar .navbar-logo {
+  font-size: 2rem;
+  font-weight: 600;
+  color: #fff;
+  font-style: italic;
+}
+
+.navbar .navbar-logo span {
+  color: var(--primary);
+}
+
+.navbar .navbar-nav a {
+  color: #fff;
+  display: inline-block;
+  font-size: 1.2rem;
+  margin: 0 1rem;
+}
+.navbar .navbar-nav a:hover {
+  color: var(--primary);
+}
+
+.navbar .navbar-nav a::after {
+  content: "";
+  display: block;
+  padding-bottom: 0.5rem;
+  border-bottom: 0.1rem solid var(--primary);
+  transform: scaleX(0);
+}
+
+.navbar .navbar-nav a:hover::after {
+  transform: scaleX(0.51);
+  transition: 0.2s linear;
+}
+
+.navbar .navbar-extra a {
+  color: #fff;
+  margin: 0 0.5rem;
+}
+
+.navbar .navbar-extra a:hover {
+  color: var(--primary);
+}
+
+#hamburger-menu {
+  display: none;
+}
+
+/*Hero Section Styles*/
+.hero {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  background-image: url("../img/background/Aswa.Mart.jpg");
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-position: center;
+  position: relative;
+}
+
+.hero .content {
+  padding: 1.3rem 7%;
+  max-width: 60rem;
+}
+
+.hero .content h1 {
+  font-size: 3rem;
+  color: #7cc949;
+  text-shadow: 1px 1px 4px rgb(1, 1, 4, 0.7);
+  line-height: 1.2;
+  margin-top: 1rem;
+}
+
+.hero .content h1 span {
+  color: #fff;
+  font-style: italic;
+}
+
+.hero .content h1 span span {
+  color: var(--primary);
+  font-style: italic;
+}
+
+.hero .content p {
+  font-size: 1.2rem;
+  color: #fff;
+  text-shadow: 1px 1px 4px rgb(1, 1, 4, 0.7);
+  line-height: 1.6rem;
+  margin-top: 1rem;
+  font-style: italic;
+  font-weight: 200;
+  text-align: justify;
+  mix-blend-mode: difference;
+}
+
+.hero .content .cta {
+  margin-top: 2rem;
+  display: inline-block;
+  padding: 0.8rem 2rem;
+  color: #fff;
+  background-color: var(--primary);
+  font-size: 1.2rem;
+  border-radius: 8px;
+  box-shadow: 1px, 1px 4px rgb(1, 1, 4, 0.7);
+}
+
+.hero .content img {
+  width: 75px;
+  height: 50px;
+  display: flex;
+  margin-top: 5rem;
+  margin-left: 4rem;
+}
+
+/*About Section Styles*/
+.about {
+  padding: 11rem 7% 8rem;
+  background: rgba(27, 67, 34, 0.925);
+}
+
+.about h2 {
+  font-size: 2.5rem;
+  color: #fff;
+  text-align: center;
+  margin-bottom: 2rem;
+}
+
+.about h2 span {
+  color: var(--primary);
+}
+
+.about .row {
+  display: flex;
+}
+
+.about .row .about-img {
+  flex: 1 1 45rem;
+}
+
+.about .row .about-img img {
+  width: 100%;
+  padding-top: 3rem;
+}
+
+.about .row .content {
+  flex: 1 1 55rem;
+  padding-left: 2rem;
+}
+
+.about .row .content h3 {
+  font-size: 1.8rem;
+  color: #7cc949;
+  padding-top: 2.3rem;
+  margin-bottom: 1rem;
+  text-align: center;
+}
+
+.about .row .content p {
+  font-size: 1.2rem;
+  color: #fff;
+  line-height: 1.6rem;
+  margin-bottom: 0.8rem;
+  text-align: justify;
+  font-weight: 200;
+}
+
+/*Menu Section Styles*/
+.menu {
+  padding: 8rem 7% 4rem;
+  background: rgba(4, 88, 25, 0.7);
+}
+
+.menu h2 {
+  font-size: 2.5rem;
+  color: var(--primary);
+  text-align: center;
+  margin-bottom: 1.5rem;
+}
+
+.menu h2 span {
+  color: #fff;
+}
+
+.menu p {
+  font-size: 1.2rem;
+  color: #fff;
+  text-align: center;
+  margin-bottom: 2rem;
+  font-weight: 200;
+}
+
+.menu .row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1.5rem;
+  justify-content: center;
+  margin-top: 1.5rem;
+}
+
+.menu .row .menu-card {
+  width: 15rem;
+  height: 19rem;
+  background-color: #7cc949;
+  padding: 1rem;
+  border-radius: 8px;
+  text-align: center;
+  box-shadow: 1px 1px 4px rgb(1, 1, 4, 0.7);
+  flex: 1 1 1 14rem;
+}
+
+.menu .row .menu-card img {
+  width: 95%;
+  border-radius: 50%;
+}
+
+.menu .row .menu-card .menu-card-title {
+  font-size: 1rem;
+  font-weight: 500;
+  color: #1c0101;
+  margin: 0.3rem 0;
+}
+
+.menu .row .menu-card .menu-card-price {
+  font-size: 1rem;
+  color: #120101;
+  font-weight: 300;
+}
+
+/*Contact Section Styles*/
+.contact {
+  padding: 8rem 7% 4rem;
+  background-color: rgba(27, 67, 34, 0.925);
+}
+
+.contact h2 {
+  font-size: 2.5rem;
+  color: var(--primary);
+  text-align: center;  
+}
+
+.contact h2 span {
+  color: #fff;
+}
+
+.contact p {
+  font-size: 1.2rem;
+  color: #fff;
+  text-align: center;  
+  font-weight: 200;
+}
+
+.contact .row {
+  display: flex;
+  margin-top: 3%;
+  background-color: #619850;
+}
+
+.contact .row .maps {
+  flex: 1 1 20rem;
+  width: 100%;
+  object-fit: cover;
+}
+
+.contact .row form {
+  flex: 1 1 20rem;
+  padding: 2rem 2rem;
+  text-align: center;
+}
+
+.contact .row form .input-group {
+  display: flex;
+  align-items: center;
+  margin-top: 1.2rem;
+  background-color: #2a6832;
+  border: 0.8px solid #eee;
+  padding-left: 1rem;
+}
+
+.contact .row form .input-group input {
+  width: 100%;
+  padding: 1rem;
+  font-size: 1.2rem;
+  background: none;
+  color: #eee;
+}
+
+.contact .row form .btn {
+  margin-top: 1.3rem;
+  display: inline-block;
+  padding: 1rem 2rem;
+  font-size: 1.2rem;
+  color: #fff;
+  background:#1d310f;
+  cursor: pointer;
+}
+
+/*Footer Section Styles*/
+footer {
+  background-color: #011102;
+  text-align: center;
+  padding: 1rem 1rem 2rem;
+}
+
+footer .socials {
+  padding: 0.5rem 1rem;
+}
+
+footer .socials a {
+  color: #fff;
+  padding: 1rem 1rem;
+}
+
+footer .socials a:hover,
+footer .socials .links a:hover {
+  color: #fae765;
+}
+
+footer .socials .links a {
+  color: #fff;
+  padding: 0.5rem 0.5rem;
+  margin-top: 2rem;
+}
+
+footer .socials .credit {
+  font-size: 0.8rem;
+}
+
+footer .socials .credit p {
+  color: #e8fc7c;
+  font-weight: 700;
+  margin-top: 2rem;
+}
+
+/* Media Queries */
+
+/*Laptop*/
+@media (max-width: 1366px) {
+  html {
+    font-size: 75%;
+  }
+}
+
+/*Tablet*/
+@media (max-width: 758px) {
+  html {
+    font-size: 62.5%;
+  }
+
+  #hamburger-menu {
+    display: inline-block;
+  }
+
+  /* Navbar Hide the navigation links on smaller screens */
+  .navbar .navbar-nav {
+    position: absolute;
+    top: 100%;
+    right: -100%;
+    background-color: #fff;
+    width: 30rem;
+    height: 100vh;
+  }
+
+  .navbar .navbar-nav.active {
+    right: 0;
+    transition: right 0.3s;
+  }
+
+  .navbar .navbar-nav a {
+    color: var(--bg);
+    display: block;
+    margin: 1.5rem;
+    padding: 0.5;
+    font-size: 1.5rem;
+  }
+
+  .navbar .navbar-nav a::after {
+    transform-origin: 0 0;
+  }
+
+  .navbar .navbar-nav a:hover::after {
+    transform: scaleX(0.18);
+  }
+
+  /*About Hide the navigation links on smaller screens */
+  .about .row {
+    flex-wrap: wrap;
+  }
+
+  .about .row .about-img img {
+    height: 24rem;
+    object-fit: cover;
+    object-position: center;
+  }
+
+  .about .row .content {
+    padding: 0 2rem;
+  }
+
+  .about .row .content h3 {
+    margin-top: 1.5rem;
+    font-size: 2rem;
+    text-align: center;
+  }
+
+  .about .row .content p {
+    font-size: 1.4rem;
+  }
+
+  /* Menu Hide the navigation links on smaller screens */
+  .menu .row {
+    flex-wrap: wrap;
+  }
+
+  .menu .row .menu-card {
+    text-align: center;
+    background-color: rgba(205, 144, 76, 0.8);
+    padding: 1rem;
+    text-align: center;
+  }
+
+  .menu .row .menu-card img {
+    width: 13.5rem;
+    object-fit: cover;
+    object-position: center;
+  }
+
+  /* Menu Hide the navigation links on smaller screens */
+
+  .contact {
+    padding: 8rem 7% 12rem;
+  }
+
+  .contact .row {
+    flex-wrap: wrap;
+  }
+
+  .contact .row .maps {
+    height: 30rem;
+  }
+
+  .contact .row form {
+    padding-top: 0;
+  }
+}
+
+/*Mobile Phone*/
+@media (max-width: 450px) {
+  html {
+    font-size: 55%;
+  }
+
+  .contact {
+    padding: 10rem 7% 12rem;
+  }
+}
